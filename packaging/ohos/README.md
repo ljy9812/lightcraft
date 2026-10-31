@@ -5,11 +5,7 @@ Runs the official `lightcraft-web` build — the same static site published as
 ArkTS shell wraps an ArkWeb `Web` component and serves the site from
 the HAP's own `rawfile`: no network origin, no server-side code.
 
-This branch (`ohos-webshell`) is the integrated form: the ArkWeb shell
-packaging under `packaging/ohos/` plus the wasm-side CJK font change
-merged from the `cjk-web-face` branch (which remains the clean
-single-purpose form for an upstream PR). Build either variant from this
-one checkout.
+The zip ships its own `zh_hans.otf` and the i18n reads the browser language — a zh-Hans device gets a native Chinese UI with no source change.
 
 ## How the shell works
 
